@@ -1,0 +1,287 @@
+.propos {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 85% 18%, rgba(8, 117, 225, 0.10), transparent 25rem),
+        linear-gradient(135deg, #ffffff 0%, #f6f9fd 100%);
+    color: #26384b;
+}
+
+.hero-props {
+    width: min(1180px, calc(100% - 40px));
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(320px, 0.9fr);
+    align-items: center;
+    gap: 70px;
+    padding: 82px 0 74px;
+}
+
+.propos-content {
+    max-width: 610px;
+}
+
+.propos-eyebrow {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: #0875e1;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+}
+
+.propos-content h1 {
+    margin: 0;
+    color: #16283a;
+    font-size: clamp(44px, 5.4vw, 70px);
+    font-weight: 800;
+    letter-spacing: -2.8px;
+    line-height: 1.08;
+}
+
+.propos-content h1 span {
+    color: #0875e1;
+}
+
+.propos-content > p {
+    max-width: 560px;
+    margin: 24px 0 30px;
+    color: #607187;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.propos-link {
+    min-height: 52px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 0 22px;
+    border-radius: 10px;
+    background: #0875e1;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 10px 24px rgba(8, 117, 225, 0.2);
+    transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.propos-link:hover {
+    transform: translateY(-2px);
+    background: #0664c2;
+    color: #ffffff;
+    box-shadow: 0 14px 28px rgba(8, 117, 225, 0.26);
+}
+
+.image-ordi {
+    position: relative;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    isolation: isolate;
+}
+
+.propos-image-circle {
+    position: absolute;
+    z-index: -1;
+    width: min(440px, 92%);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #eaf4ff, #d6e9ff);
+}
+
+.image-ordi img {
+    display: block;
+    width: 112%;
+    max-width: 560px;
+    filter: drop-shadow(0 24px 24px rgba(38, 56, 75, 0.13));
+    animation: propos-float 4.5s ease-in-out infinite;
+}
+
+.propos-image-note {
+    position: absolute;
+    right: -4px;
+    bottom: 8%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 18px;
+    border: 1px solid rgba(230, 237, 245, 0.9);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.94);
+    color: #26384b;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 12px 30px rgba(38, 56, 75, 0.1);
+}
+
+.propos-note-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #21b573;
+    box-shadow: 0 0 0 4px rgba(33, 181, 115, 0.12);
+}
+
+.propos-values {
+    padding: 72px 20px 88px;
+    background: #ffffff;
+}
+
+.propos-values-heading {
+    max-width: 650px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.propos-values-heading .propos-eyebrow {
+    margin-bottom: 12px;
+}
+
+.propos-values-heading h2 {
+    margin: 0;
+    color: #16283a;
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: -1.2px;
+}
+
+.propos-values-heading p {
+    margin: 12px 0 0;
+    color: #607187;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.propos-values-grid {
+    width: min(1180px, 100%);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.propos-value-card {
+    padding: 30px;
+    border: 1px solid #e6edf5;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 12px 35px rgba(38, 56, 75, 0.06);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.propos-value-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(8, 117, 225, 0.24);
+    box-shadow: 0 18px 42px rgba(38, 56, 75, 0.11);
+}
+
+.propos-value-icon {
+    width: 54px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 20px;
+    border-radius: 14px;
+    background: #eef6ff;
+    color: #0875e1;
+    font-size: 25px;
+}
+
+.propos-value-card h3 {
+    margin: 0 0 10px;
+    color: #16283a;
+    font-size: 20px;
+}
+
+.propos-value-card p {
+    margin: 0;
+    color: #607187;
+    line-height: 1.7;
+}
+
+@keyframes propos-float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@media (max-width: 900px) {
+    .hero-props {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 58px 0 64px;
+        text-align: center;
+    }
+
+    .propos-content {
+        margin: 0 auto;
+    }
+
+    .propos-content > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .image-ordi {
+        width: min(560px, 100%);
+        margin: 0 auto;
+    }
+
+    .propos-image-note {
+        right: 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .hero-props {
+        width: min(100% - 28px, 1180px);
+        gap: 28px;
+        padding: 44px 0 52px;
+    }
+
+    .propos-content h1 {
+        font-size: 44px;
+        letter-spacing: -1.8px;
+    }
+
+    .propos-content > p {
+        font-size: 16px;
+    }
+
+    .propos-image-note {
+        right: 0;
+        bottom: 3%;
+        padding: 11px 13px;
+        font-size: 12px;
+    }
+
+    .propos-values {
+        padding: 52px 14px 60px;
+    }
+
+    .propos-values-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .propos-value-card {
+        padding: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .image-ordi img {
+        animation: none;
+    }
+
+    .propos-link,
+    .propos-value-card {
+        transition: none;
+    }
+}
